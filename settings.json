@@ -1,0 +1,14 @@
+{
+  "prefix": "&",
+  "welcomeEnabled": false,
+  "welcomeChannelId": "",
+  "welcomeMessage": "Welcome {user} to **{server}**!",
+  "automodEnabled": false,
+  "blockInvites": true,
+  "blockLinks": false,
+  "blockedWords": [],
+  "ticketCategoryId": "",
+  "ticketSupportRoleId": "",
+  "activityStatus": "online",
+  "activityText": "Fortex | &help"
+}
